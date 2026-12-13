@@ -102,6 +102,8 @@ async function serve(output, port) {
     ".js": "text/javascript; charset=utf-8",
     ".json": "application/json",
     ".css": "text/css",
+    ".woff2": "font/woff2",
+    ".txt": "text/plain; charset=utf-8",
     ".webp": "image/webp",
     ".png": "image/png",
     ".svg": "image/svg+xml",

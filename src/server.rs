@@ -291,6 +291,8 @@ async fn presentation_asset(AxumPath(asset): AxumPath<String>) -> Result<Respons
         | "map-search.js"
         | "map-projection.js"
         | "presentation-config.js" => "text/javascript; charset=utf-8",
+        "jetbrains-mono-700.woff2" => "font/woff2",
+        "LICENSE-jetbrains-mono.txt" => "text/plain; charset=utf-8",
         _ => return Err(StatusCode::NOT_FOUND),
     };
     static_file(&format!("static/{asset}"), content_type)

@@ -25,6 +25,8 @@ const STATIC = [
   "map-projection.js",
   "presentation-config.js",
   "index.html",
+  "jetbrains-mono-700.woff2",
+  "LICENSE-jetbrains-mono.txt",
   "neighborhoods.json",
   "_headers",
 ];

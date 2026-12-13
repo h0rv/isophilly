@@ -15,6 +15,8 @@ TILE_DIGEST = re.compile(r"[0-9a-f]{64}")
 TILE_VERSION = re.compile(r"[0-9A-Za-z-]+")
 STATIC_FILES = (
     "index.html",
+    "jetbrains-mono-700.woff2",
+    "LICENSE-jetbrains-mono.txt",
     "app.js",
     "city-overlay.js",
     "neighborhoods.json",
